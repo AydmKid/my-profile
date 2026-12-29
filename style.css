@@ -425,3 +425,10 @@ html[dir="rtl"] .tl-card:hover { transform: translateX(-6px); }
     .js .reveal { opacity: 1; transform: none; filter: none; }
     .cursor-glow, #particles { display: none; }
 }
+
+/* ---------- Certificate ---------- */
+.cert { display: flex; align-items: center; gap: 1.2rem; margin-top: 1.3rem; padding: 1.5rem 1.8rem; }
+.cert > i { width: 56px; height: 56px; flex-shrink: 0; border-radius: 16px; display: grid; place-items: center;
+    font-size: 1.5rem; background: var(--grad); color: #0b0d10; }
+.cert h3 { font-size: 1.1rem; }
+.cert p { color: var(--muted); font-size: .95rem; }
