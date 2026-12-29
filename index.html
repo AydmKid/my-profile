@@ -1,154 +1,482 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Developer</title>
-    <meta name="tekno" content="best developer">
-    <link rel="stylesheet" href="style.css">
+    <title>Ali Yousef | Odoo ERP Developer &amp; IT Administrator</title>
+    <meta name="description" content="Ali Yousef, Odoo ERP Developer and IT Administrator in Riyadh with 6+ years of experience in Odoo 18 (Odoo.sh), bilingual custom modules, ZATCA e-invoicing, WhatsApp and Microsoft 365 integrations.">
+    <meta name="theme-color" content="#0b0d10">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ali Yousef | Odoo ERP Developer & IT Administrator">
+    <meta property="og:description" content="6+ years in Odoo ERP development, business automation, ZATCA e-invoicing and IT infrastructure. Riyadh, Saudi Arabia.">
+    <meta property="og:image" content="https://aydmkid.github.io/my-profile/assets/img/ali-og.jpg">
+    <meta property="og:url" content="https://aydmkid.github.io/my-profile/">
     <link rel="icon" href="dev.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous"/>
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        (function () {
+            var d = document.documentElement, l = null;
+            d.classList.add("js");
+            try { l = localStorage.getItem("lang"); } catch (e) {}
+            if (!l) l = (navigator.language || "").toLowerCase().indexOf("ar") === 0 ? "ar" : "en";
+            d.lang = l; d.dir = l === "ar" ? "rtl" : "ltr";
+        })();
+    </script>
 </head>
 <body>
-    <section class="home" id="home">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <!-- NAV -->
+    <header class="nav" id="nav">
+        <a href="#home" class="logo" aria-label="Ali Yousef">
+            <span class="logo-mark">AY</span>
+            <span class="logo-text"><span class="en">Ali <b>Yousef</b></span><span class="ar">علي <b>يوسف</b></span></span>
+        </a>
         <nav>
-            <h2>Software <span> Developer</span></h2>
-            <ul id="action"></ul>
-            <a href="#contact" class="btn">Subscribe</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about"><span class="en">About</span><span class="ar">نبذة</span></a></li>
+                <li><a href="#expertise"><span class="en">Expertise</span><span class="ar">التخصص</span></a></li>
+                <li><a href="#experience"><span class="en">Experience</span><span class="ar">الخبرات</span></a></li>
+                <li><a href="#skills"><span class="en">Skills</span><span class="ar">المهارات</span></a></li>
+                <li><a href="#projects"><span class="en">Projects</span><span class="ar">المشاريع</span></a></li>
+                <li><a href="#contact"><span class="en">Contact</span><span class="ar">تواصل</span></a></li>
+            </ul>
         </nav>
-        <div class="content"> 
-            <div class="container-texts" data-aos="fade-right">
-                <h4>Hello, my name is</h4>
-                <h1>Ali <span>Yousof</span></h1>
-                <h3>I`m a <span>Full-Stack</span> developer</h3>
-                <a href="ALI-YOUSOF-DAFFAALLAH-CV.pdf" class="btn" download="Ali_Yousof_Resume.pdf" download>Download CV</a>
-                <div class="social">
-                    <a href="https://www.instagram.com/eng_tekno_/" target="_blank"> <img src="get-hub.png" alt="Instagram"></a>
-                    <a href="https://www.linkedin.com/in/ali-yousof-876056234/" target="_blank"> <img src="linkedin.png" alt="LinkedIn"></a>
-                </div>
-            </div>
-            <div class="container-images" data-aos="fade-left">
-                <img src="tekno.jpeg" alt="Ali Yousof" class="my-pic">
-            </div>
-            <div class="container-circle">
-                <div class="circle" style="--i:0"></div>
-                <div class="circle" style="--i:1"></div>
-                <div class="circle" style="--i:2"></div>
-                <div class="circle" style="--i:3"></div>
-                <div class="circle" style="--i:4"></div>
-                <div class="circle" style="--i:5"></div>
-                <div class="circle" style="--i:6"></div>
-                <div class="circle" style="--i:7"></div>
-                <div class="circle" style="--i:8"></div>
-                <div class="circle" style="--i:9"></div>
-            </div>
+        <div class="nav-actions">
+            <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">
+                <span class="en">العربية</span><span class="ar">English</span>
+            </button>
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
         </div>
-    </section>
+    </header>
 
-    <!-- ABOUT -->
-    <section class="about" id="about">
-        <div class="container-images" data-aos="zoom-in">
-            <img src="Programer.png" alt="Programmer">
-        </div>
-        <div class="container-texts" data-aos="fade-up">
-            <h1>About <span>Me</span></h1>
-            <h5><span>Full-Stack </span>Developer</h5>
-            <p>
-                I am a passionate and self-driven Full-Stack Developer with expertise in creating robust and scalable solutions for web, mobile, and ERP systems. With a strong background in Odoo development, mobile app design, and web technologies, I thrive on turning ideas into functional, user-friendly applications. 
-                <br><br>
-                Working independently, I take pride in delivering high-quality projects tailored to meet unique client requirements. My skills span across front-end and back-end development, database management, and system architecture. I am committed to continuous learning and staying updated with the latest technologies to provide innovative solutions.
-            </p>
-        </div>        
-    </section>
+    <main>
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <canvas id="particles" aria-hidden="true"></canvas>
+            <div class="blob blob-1" aria-hidden="true"></div>
+            <div class="blob blob-2" aria-hidden="true"></div>
+            <div class="grid-bg" aria-hidden="true"></div>
 
-    <!-- SERVICES -->
-    <section class="services" id="services">
-        <h1 class="text-center"><span>My</span> Services</h1>
-        <div class="box">
-            <div class="card" data-aos="flip-left">
-                <i class="fas fa-mobile-alt"></i>
-                <h5>Mobile Dev</h5>
-                <div class="par">
-                    <p>I develop high-quality Android/iOS apps tailored to business goals using Flutter and native tools.</p>
+            <div class="hero-inner container">
+                <div class="hero-text">
+                    <p class="badge reveal">
+                        <span class="dot"></span>
+                        <span class="en">Open to new opportunities in Saudi Arabia</span>
+                        <span class="ar">متاح لفرص عمل جديدة في المملكة</span>
+                    </p>
+                    <h1 class="reveal" data-delay="1">
+                        <span class="en">Hi, I'm <span class="gradient-text">Ali Yousef</span></span>
+                        <span class="ar">أهلاً، أنا <span class="gradient-text">علي يوسف</span></span>
+                    </h1>
+                    <p class="typing reveal" data-delay="2">
+                        <span class="typed" id="typed">Odoo ERP Developer</span><span class="caret" aria-hidden="true"></span>
+                    </p>
+                    <p class="hero-sub reveal" data-delay="3">
+                        <span class="en">Odoo 18 developer and IT administrator with 6+ years of experience. I build bilingual (Arabic/English) custom modules, automate business workflows, keep invoicing ZATCA-compliant, and connect Odoo with WhatsApp, Microsoft 365 and AI.</span>
+                        <span class="ar">مطوّر Odoo 18 ومسؤول تقنية معلومات بخبرة تزيد على 6 سنوات. أبني وحدات مخصصة ثنائية اللغة (عربي/إنجليزي)، وأؤتمت سير العمل، وأضمن الامتثال للفوترة الإلكترونية ZATCA، وأربط Odoo مع WhatsApp و Microsoft 365 والذكاء الاصطناعي.</span>
+                    </p>
+                    <div class="hero-cta reveal" data-delay="4">
+                        <a class="btn btn-primary magnetic" href="cv/Ali-Yousef-CV-EN.pdf" download="Ali-Yousef-CV-EN.pdf" data-cv-en="cv/Ali-Yousef-CV-EN.pdf" data-cv-ar="cv/Ali-Yousef-CV-AR.pdf" id="heroCv">
+                            <i class="fa-solid fa-file-arrow-down"></i>
+                            <span class="en">Download CV</span><span class="ar">تحميل السيرة الذاتية</span>
+                        </a>
+                        <a class="btn btn-ghost magnetic" href="#contact">
+                            <i class="fa-regular fa-paper-plane"></i>
+                            <span class="en">Get in touch</span><span class="ar">تواصل معي</span>
+                        </a>
+                    </div>
+                    <div class="hero-social reveal" data-delay="5">
+                        <a href="https://www.linkedin.com/in/engr-ali-youssef-876056234/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/AydmKid" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://wa.me/966557277941" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="mailto:aydmkid@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+                        <a href="https://www.instagram.com/eng_tekno_/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
                 </div>
-            </div>
-            <div class="card" data-aos="flip-left" data-aos-delay="100">
-                <i class="fas fa-laptop-code"></i>
-                <h5>System Dev</h5>
-                <div class="par">
-                    <p>I build scalable, secure backend systems with API integration, automation, and ERP support.</p>
-                </div>
-            </div>
-            <div class="card" data-aos="flip-left" data-aos-delay="200">
-                <i class="fas fa-file-code"></i>
-                <h5>Web Dev</h5>
-                <div class="par">
-                    <p>From websites to dashboards, I create clean, responsive, and dynamic web applications.</p>
-                </div>
-            </div>
-            <div class="card" data-aos="flip-left" data-aos-delay="300">
-                <i class="fas fa-sitemap"></i>
-                <h5>Architect</h5>
-                <div class="par">
-                    <p>I design software architecture that ensures high performance, modularity, and scalability.</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- SKILLS -->
-    <section class="skills" id="skills">
-        <div class="container-skills" data-aos="fade-up">
-            <h1><span>My </span>Skills</h1>
-            <div class="content-skills">
-                <div class="skill"><img src="android_studio.png" alt="Android Studio"/></div>
-                <div class="skill"><img src="css.png" alt="CSS"/></div>
-                <div class="skill"><img src="dart.png" alt="Dart"/></div>
-                <div class="skill"><img src="File_Zilla.png" alt="FileZilla"/></div>
-                <div class="skill"><img src="get-hub.png" alt="GitHub"/></div>
-                <div class="skill"><img src="html.png" alt="HTML"/></div>
-                <div class="skill"><img src="java.png" alt="Java"/></div>
-                <div class="skill"><img src="js.png" alt="JavaScript"/></div>
-                <div class="skill"><img src="linux.png" alt="Linux"/></div>
-                <div class="skill"><img src="php.png" alt="PHP"/></div>
-                <div class="skill"><img src="postgres.png" alt="PostgreSQL"/></div>
-                <div class="skill"><img src="sql.png" alt="SQL"/></div>
-                <div class="skill"><img src="postman.png" alt="Postman"/></div>
-                <div class="skill"><img src="python.png" alt="Python"/></div>
-                <div class="skill"><img src="terminal.png" alt="Terminal"/></div>
-                <div class="skill"><img src="xml.png" alt="XML"/></div>
-                <div class="skill"><img src="flutter.png" alt="Flutter"/></div>
+                <div class="hero-visual reveal" data-delay="2">
+                    <div class="photo-wrap tilt">
+                        <div class="photo-ring" aria-hidden="true"></div>
+                        <picture>
+                            <source srcset="assets/img/ali.webp" type="image/webp">
+                            <img src="assets/img/ali.jpg" alt="Ali Yousef" class="photo" width="800" height="1000">
+                        </picture>
+                        <div class="float-chip chip-1"><i class="fa-solid fa-cubes"></i> Odoo 18</div>
+                        <div class="float-chip chip-2"><i class="fa-solid fa-receipt"></i> ZATCA</div>
+                        <div class="float-chip chip-3"><i class="fa-solid fa-robot"></i> AI &amp; MCP</div>
+                    </div>
+                </div>
             </div>
-        </div>
-        <div class="container-images" data-aos="zoom-in">
-            <img src="skill.png" alt="Skills">
-        </div>
-    </section>
 
-    <!-- CONTACT / FOOTER -->
-    <footer id="contact">
-        <div class="content-footer">
-            <h2>Ali <span>Yousof</span></h2>
-            <div class="contact">
-                <p>
-                    <i class="fab fa-whatsapp"></i>
-                    <strong>WhatsApp:</strong>
-                    <a href="https://wa.me/+966557277941" target="_blank">+966557277941</a>
-                </p>
-                <p>
-                    <i class="fas fa-envelope"></i>
-                    <strong>Email:</strong>
-                    <a href="mailto:aydmkid@gmail.com">aydmkid@gmail.com</a>
-                </p>
+            <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+        </section>
+
+        <!-- MARQUEE -->
+        <div class="marquee" aria-hidden="true" dir="ltr">
+            <div class="marquee-track">
+                <span>Odoo 18</span><i>✦</i><span>Odoo.sh</span><i>✦</i><span>Python</span><i>✦</i><span>ZATCA e-Invoicing</span><i>✦</i>
+                <span>WhatsApp Business API</span><i>✦</i><span>Microsoft 365</span><i>✦</i><span>MCP Server</span><i>✦</i><span>PostgreSQL</span><i>✦</i>
+                <span>Grandstream PBX</span><i>✦</i><span>Flutter</span><i>✦</i><span>REST APIs</span><i>✦</i><span>Networking</span><i>✦</i>
+                <span>Odoo 18</span><i>✦</i><span>Odoo.sh</span><i>✦</i><span>Python</span><i>✦</i><span>ZATCA e-Invoicing</span><i>✦</i>
+                <span>WhatsApp Business API</span><i>✦</i><span>Microsoft 365</span><i>✦</i><span>MCP Server</span><i>✦</i><span>PostgreSQL</span><i>✦</i>
+                <span>Grandstream PBX</span><i>✦</i><span>Flutter</span><i>✦</i><span>REST APIs</span><i>✦</i><span>Networking</span><i>✦</i>
             </div>
-            <p class="end">CopyRight By <span>Ali Yousof</span></p>
+        </div>
+
+        <!-- ABOUT -->
+        <section class="section" id="about">
+            <div class="container about-grid">
+                <div class="about-text">
+                    <p class="eyebrow reveal"><span class="en">About me</span><span class="ar">نبذة عني</span></p>
+                    <h2 class="section-title reveal">
+                        <span class="en">I turn business processes into <span class="gradient-text">working ERP systems</span>.</span>
+                        <span class="ar">أحوّل إجراءات العمل إلى <span class="gradient-text">أنظمة ERP فعّالة</span>.</span>
+                    </h2>
+                    <p class="reveal">
+                        <span class="en">I'm a System Developer and ERP Specialist based in Riyadh. Today I run and develop Odoo 18 on Odoo.sh for an industrial manufacturer: custom bilingual modules, approval workflows, automated actions, e-invoicing compliance and integrations with WhatsApp, Microsoft 365 and AI assistants.</span>
+                        <span class="ar">مطوّر أنظمة وأخصائي ERP مقيم في الرياض. أعمل حالياً على إدارة وتطوير Odoo 18 على Odoo.sh لمصنع صناعي: وحدات مخصصة ثنائية اللغة، وسير عمل الموافقات، والإجراءات الآلية، والامتثال للفوترة الإلكترونية، والربط مع WhatsApp و Microsoft 365 ومساعدات الذكاء الاصطناعي.</span>
+                    </p>
+                    <p class="reveal">
+                        <span class="en">Alongside the ERP, I look after the IT that keeps a company running: networks, PBX/VoIP, biometric attendance, and Microsoft 365 &amp; Exchange Online administration. I work closely with every department to deliver practical solutions that scale.</span>
+                        <span class="ar">وإلى جانب نظام ERP، أدير البنية التقنية التي تُبقي الشركة تعمل: الشبكات، والسنترال PBX/VoIP، وأنظمة الحضور بالبصمة، وإدارة Microsoft 365 و Exchange Online. وأعمل عن قرب مع مختلف الإدارات لتقديم حلول عملية قابلة للتوسع.</span>
+                    </p>
+                    <div class="about-meta reveal">
+                        <div><i class="fa-solid fa-location-dot"></i><span class="en">Riyadh, Saudi Arabia</span><span class="ar">الرياض، المملكة العربية السعودية</span></div>
+                        <div><i class="fa-solid fa-graduation-cap"></i><span class="en">BSc Information Technology, Jordanian Sudanese University</span><span class="ar">بكالوريوس تقنية المعلومات، الجامعة الأردنية السودانية</span></div>
+                        <div><i class="fa-solid fa-language"></i><span class="en">Arabic (native) · English (very good)</span><span class="ar">العربية (اللغة الأم) · الإنجليزية (جيد جداً)</span></div>
+                    </div>
+                </div>
+                <div class="stats">
+                    <div class="stat card-glow reveal" data-delay="1">
+                        <strong><span class="counter" data-target="6">6</span>+</strong>
+                        <span class="en">Years of experience</span><span class="ar">سنوات خبرة</span>
+                    </div>
+                    <div class="stat card-glow reveal" data-delay="2">
+                        <strong><span class="counter" data-target="5">5</span></strong>
+                        <span class="en">Organizations</span><span class="ar">جهات عمل</span>
+                    </div>
+                    <div class="stat card-glow reveal" data-delay="3">
+                        <strong><span class="counter" data-target="7">7</span>+</strong>
+                        <span class="en">Key projects</span><span class="ar">مشاريع رئيسية</span>
+                    </div>
+                    <div class="stat card-glow reveal" data-delay="4">
+                        <strong>AR/EN</strong>
+                        <span class="en">Bilingual modules</span><span class="ar">وحدات ثنائية اللغة</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERTISE -->
+        <section class="section section-alt" id="expertise">
+            <div class="container">
+                <p class="eyebrow reveal center"><span class="en">What I do</span><span class="ar">ماذا أقدم</span></p>
+                <h2 class="section-title center reveal">
+                    <span class="en">Core <span class="gradient-text">expertise</span></span>
+                    <span class="ar">مجالات <span class="gradient-text">التخصص</span></span>
+                </h2>
+                <div class="cards">
+                    <article class="card card-glow tilt reveal" data-delay="1">
+                        <div class="card-icon"><i class="fa-solid fa-cubes"></i></div>
+                        <h3><span class="en">Odoo ERP Development</span><span class="ar">تطوير Odoo ERP</span></h3>
+                        <p><span class="en">Custom Odoo 18 modules in Python, XML and JavaScript: models, views and business logic, deployed across dev, staging and production on Odoo.sh.</span><span class="ar">وحدات Odoo 18 مخصصة بلغة Python و XML و JavaScript: النماذج والواجهات ومنطق العمل، ونشرها عبر بيئات التطوير والاختبار والإنتاج على Odoo.sh.</span></p>
+                    </article>
+                    <article class="card card-glow tilt reveal" data-delay="2">
+                        <div class="card-icon"><i class="fa-solid fa-gears"></i></div>
+                        <h3><span class="en">Automation &amp; ZATCA</span><span class="ar">الأتمتة و ZATCA</span></h3>
+                        <p><span class="en">Automated actions, scheduled jobs and approval workflows for sales, customers and product coding, with ZATCA e-invoicing compliance and validation.</span><span class="ar">إجراءات آلية ومهام مجدولة وسير عمل موافقات للمبيعات والعملاء وترميز المنتجات، مع الامتثال للفوترة الإلكترونية ZATCA والتحقق منها.</span></p>
+                    </article>
+                    <article class="card card-glow tilt reveal" data-delay="3">
+                        <div class="card-icon"><i class="fa-solid fa-plug-circle-bolt"></i></div>
+                        <h3><span class="en">Integrations &amp; AI</span><span class="ar">التكامل والذكاء الاصطناعي</span></h3>
+                        <p><span class="en">Odoo connected to WhatsApp Business (AI auto-replies, chatbots, campaigns), Microsoft 365 via OAuth, REST APIs, and AI assistants through an Odoo MCP server.</span><span class="ar">ربط Odoo مع WhatsApp Business (ردود آلية بالذكاء الاصطناعي، روبوتات محادثة، حملات)، و Microsoft 365 عبر OAuth، وواجهات REST، ومساعدات الذكاء الاصطناعي عبر خادم Odoo MCP.</span></p>
+                    </article>
+                    <article class="card card-glow tilt reveal" data-delay="4">
+                        <div class="card-icon"><i class="fa-solid fa-network-wired"></i></div>
+                        <h3><span class="en">IT Infrastructure</span><span class="ar">البنية التحتية</span></h3>
+                        <p><span class="en">Routers, switches and Wi-Fi, Grandstream UCM PBX &amp; VoIP, ZKTeco attendance, and Microsoft 365 / Exchange Online with MFA and Conditional Access.</span><span class="ar">أجهزة التوجيه والمحوّلات والشبكات اللاسلكية، والسنترال Grandstream UCM و VoIP، وأنظمة حضور ZKTeco، و Microsoft 365 / Exchange Online مع MFA والوصول المشروط.</span></p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section class="section" id="experience">
+            <div class="container">
+                <p class="eyebrow reveal center"><span class="en">Career</span><span class="ar">المسيرة المهنية</span></p>
+                <h2 class="section-title center reveal">
+                    <span class="en">Work <span class="gradient-text">experience</span></span>
+                    <span class="ar">الخبرات <span class="gradient-text">العملية</span></span>
+                </h2>
+
+                <div class="timeline" id="timeline">
+                    <div class="timeline-line"><div class="timeline-fill" id="timelineFill"></div></div>
+
+                    <div class="tl-item reveal">
+                        <div class="tl-dot current"></div>
+                        <div class="tl-card card-glow">
+                            <div class="tl-head">
+                                <div>
+                                    <h3><span class="en">Odoo ERP Developer &amp; IT Administrator</span><span class="ar">مطوّر أنظمة Odoo ERP ومسؤول تقنية معلومات</span></h3>
+                                    <p class="tl-company"><span class="en">Mqayes Aldeeqah Factory Company</span><span class="ar">مصنع مقاييس الدقة للمعدات</span></p>
+                                </div>
+                                <div class="tl-meta">
+                                    <span class="tl-date"><span class="en">May 2025 – Present</span><span class="ar">مايو 2025 – حتى الآن</span></span>
+                                    <span class="tl-place"><span class="en">Riyadh, KSA</span><span class="ar">الرياض، السعودية</span></span>
+                                </div>
+                            </div>
+                            <ul class="en">
+                                <li>Manage, configure, customize and troubleshoot Odoo 18 on Odoo.sh; develop bilingual (Arabic/English) custom modules and manage deployment across development, testing and production.</li>
+                                <li>Set up and manage an Odoo MCP server connecting the ERP with AI assistants for data access and workflow automation.</li>
+                                <li>Implement automated actions, scheduled jobs and approval workflows for sales, customer management and product coding.</li>
+                                <li>Ensure compliance with ZATCA e-invoicing requirements and validate electronic invoices.</li>
+                                <li>Integrate Odoo with WhatsApp Business for AI-powered auto-replies, chatbots and marketing campaigns; manage Grandstream UCM6302A PBX, VoIP and ZKTeco biometric attendance.</li>
+                                <li>Manage routers, switches and wireless access points; administer Microsoft 365 &amp; Exchange Online (MFA, password policies, Conditional Access) and integrate it with Odoo via OAuth.</li>
+                            </ul>
+                            <ul class="ar">
+                                <li>إدارة نظام Odoo 18 على منصة Odoo.sh وتهيئته وتخصيصه ومعالجة أعطاله، وتطوير وحدات مخصصة ثنائية اللغة وإدارة نشرها عبر بيئات التطوير والاختبار والإنتاج.</li>
+                                <li>إعداد وإدارة خادم Odoo MCP يربط نظام ERP بمساعدات الذكاء الاصطناعي للوصول إلى البيانات وأتمتة سير العمل.</li>
+                                <li>تنفيذ الإجراءات الآلية والمهام المجدولة وسير عمل الموافقات للمبيعات وإدارة العملاء وترميز المنتجات.</li>
+                                <li>ضمان الامتثال لمتطلبات الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك (ZATCA) والتحقق من صحة الفواتير.</li>
+                                <li>ربط Odoo مع WhatsApp Business للردود الآلية المدعومة بالذكاء الاصطناعي وروبوتات المحادثة والحملات التسويقية، وإدارة السنترال Grandstream UCM6302A و VoIP وأنظمة الحضور بالبصمة ZKTeco.</li>
+                                <li>إدارة أجهزة الشبكة ونقاط الوصول اللاسلكية، وإدارة Microsoft 365 و Exchange Online (MFA، سياسات كلمات المرور، الوصول المشروط) وربطه مع Odoo عبر OAuth.</li>
+                            </ul>
+                            <div class="tags"><span>Odoo 18</span><span>Odoo.sh</span><span>MCP</span><span>ZATCA</span><span>WhatsApp API</span><span>Microsoft 365</span></div>
+                        </div>
+                    </div>
+
+                    <div class="tl-item reveal">
+                        <div class="tl-dot"></div>
+                        <div class="tl-card card-glow">
+                            <div class="tl-head">
+                                <div>
+                                    <h3><span class="en">System Developer &amp; Technical Support Specialist (Odoo.sh)</span><span class="ar">مطوّر أنظمة وأخصائي دعم فني (Odoo.sh)</span></h3>
+                                    <p class="tl-company"><span class="en">Kadi Outdoor Group</span><span class="ar">مجموعة كادي أوتدور</span></p>
+                                </div>
+                                <div class="tl-meta">
+                                    <span class="tl-date"><span class="en">May 2024 – Apr 2025</span><span class="ar">مايو 2024 – أبريل 2025</span></span>
+                                    <span class="tl-place"><span class="en">Dammam, KSA</span><span class="ar">الدمام، السعودية</span></span>
+                                </div>
+                            </div>
+                            <ul class="en">
+                                <li>Developed and customized Odoo ERP modules based on requirements gathered from different departments.</li>
+                                <li>Provided technical support and end-user training, troubleshooting system issues to keep daily operations smooth.</li>
+                                <li>Maintained and optimized system performance, including database management and bug fixing.</li>
+                                <li>Assisted in system integration and deployment.</li>
+                            </ul>
+                            <ul class="ar">
+                                <li>تطوير وتخصيص وحدات Odoo ERP وفق متطلبات العمل المجمّعة من مختلف الإدارات.</li>
+                                <li>تقديم الدعم الفني وتدريب المستخدمين، ومعالجة مشكلات النظام لضمان سير العمليات اليومية بسلاسة.</li>
+                                <li>صيانة أداء النظام وتحسينه، بما في ذلك إدارة قواعد البيانات وإصلاح الأخطاء البرمجية.</li>
+                                <li>المساعدة في عمليات تكامل الأنظمة ونشرها.</li>
+                            </ul>
+                            <div class="tags"><span>Odoo.sh</span><span>Python</span><span>PostgreSQL</span><span><span class="en">Training</span><span class="ar">تدريب</span></span></div>
+                        </div>
+                    </div>
+
+                    <div class="tl-item reveal">
+                        <div class="tl-dot"></div>
+                        <div class="tl-card card-glow">
+                            <div class="tl-head">
+                                <div>
+                                    <h3><span class="en">System Developer</span><span class="ar">مطوّر أنظمة</span></h3>
+                                    <p class="tl-company"><span class="en">Asir Cooperative Factory</span><span class="ar">مصنع عسير التعاوني</span></p>
+                                </div>
+                                <div class="tl-meta">
+                                    <span class="tl-date"><span class="en">Apr 2022 – Apr 2024</span><span class="ar">أبريل 2022 – أبريل 2024</span></span>
+                                    <span class="tl-place"><span class="en">Asir, KSA</span><span class="ar">عسير، السعودية</span></span>
+                                </div>
+                            </div>
+                            <ul class="en">
+                                <li>Designed and implemented custom Odoo modules, building models, views and business logic in Python to automate workflows.</li>
+                                <li>Created user-friendly interfaces with Odoo's framework and custom JavaScript.</li>
+                                <li>Developed a cross-platform (iOS/Android) Flutter app integrated with the Odoo backend via REST APIs for real-time sync.</li>
+                                <li>Built responsive, interactive web pages with HTML5, CSS and JavaScript, including custom animations and effects.</li>
+                            </ul>
+                            <ul class="ar">
+                                <li>تصميم وتنفيذ وحدات Odoo مخصصة، وبناء النماذج والواجهات ومنطق العمل بلغة Python لأتمتة سير العمل.</li>
+                                <li>إنشاء واجهات سهلة الاستخدام باستخدام إطار عمل Odoo وأكواد JavaScript مخصصة.</li>
+                                <li>تطوير تطبيق جوال متعدد المنصات (iOS/Android) بتقنية Flutter مرتبط بنظام Odoo عبر RESTful API لمزامنة البيانات لحظياً.</li>
+                                <li>بناء صفحات ويب تفاعلية ومتجاوبة باستخدام HTML5 و CSS و JavaScript تتضمن حركات وتأثيرات مخصصة.</li>
+                            </ul>
+                            <div class="tags"><span>Odoo</span><span>Python</span><span>Flutter</span><span>REST API</span><span>JavaScript</span></div>
+                        </div>
+                    </div>
+
+                    <div class="tl-item reveal">
+                        <div class="tl-dot"></div>
+                        <div class="tl-card card-glow">
+                            <div class="tl-head">
+                                <div>
+                                    <h3><span class="en">System Administrator</span><span class="ar">مسؤول أنظمة</span></h3>
+                                    <p class="tl-company"><span class="en">Hexagon Integrated Solutions Limited</span><span class="ar">شركة هيكساجون للحلول المتكاملة المحدودة</span></p>
+                                </div>
+                                <div class="tl-meta">
+                                    <span class="tl-date"><span class="en">May 2020 – Dec 2021</span><span class="ar">مايو 2020 – ديسمبر 2021</span></span>
+                                    <span class="tl-place"><span class="en">Khartoum, Sudan</span><span class="ar">الخرطوم، السودان</span></span>
+                                </div>
+                            </div>
+                            <ul class="en">
+                                <li>Ran and supported the personnel, attendance and leave system with minimal downtime.</li>
+                                <li>Monitored performance, applied updates, maintained databases and resolved user issues.</li>
+                                <li>Built a mobile app giving users easy access to the system.</li>
+                            </ul>
+                            <ul class="ar">
+                                <li>إدارة تشغيل نظام شؤون الموظفين والحضور والإجازات ودعمه فنياً لضمان سلاسة عمله وتقليل فترات التوقف.</li>
+                                <li>مراقبة أداء النظام وتطبيق التحديثات وصيانة قواعد البيانات ومعالجة مشكلات المستخدمين.</li>
+                                <li>بناء تطبيق جوال يتيح للمستخدمين الوصول إلى النظام بسهولة.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="tl-item reveal">
+                        <div class="tl-dot"></div>
+                        <div class="tl-card card-glow">
+                            <div class="tl-head">
+                                <div>
+                                    <h3><span class="en">Technical Support</span><span class="ar">دعم فني</span></h3>
+                                    <p class="tl-company"><span class="en">Jordanian Sudanese College</span><span class="ar">الكلية الأردنية السودانية</span></p>
+                                </div>
+                                <div class="tl-meta">
+                                    <span class="tl-date"><span class="en">Sep 2017 – Jan 2020</span><span class="ar">سبتمبر 2017 – يناير 2020</span></span>
+                                    <span class="tl-place"><span class="en">Khartoum, Sudan</span><span class="ar">الخرطوم، السودان</span></span>
+                                </div>
+                            </div>
+                            <ul class="en">
+                                <li>First-line technical support for users, resolving hardware and software issues quickly.</li>
+                            </ul>
+                            <ul class="ar">
+                                <li>تقديم الدعم الفني من المستوى الأول للمستخدمين وحل مشكلات الأجهزة والبرمجيات بسرعة.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section section-alt" id="skills">
+            <div class="container">
+                <p class="eyebrow reveal center"><span class="en">Toolbox</span><span class="ar">الأدوات</span></p>
+                <h2 class="section-title center reveal">
+                    <span class="en">Skills &amp; <span class="gradient-text">tools</span></span>
+                    <span class="ar">المهارات <span class="gradient-text">والأدوات</span></span>
+                </h2>
+                <div class="skill-groups">
+                    <div class="skill-group card-glow reveal" data-delay="1">
+                        <h3><i class="fa-solid fa-cubes"></i><span class="en">ERP &amp; Integrations</span><span class="ar">أنظمة ERP والتكامل</span></h3>
+                        <div class="chips"><span>Odoo 18</span><span>Odoo.sh</span><span><span class="en">Custom modules</span><span class="ar">وحدات مخصصة</span></span><span>MCP Server</span><span>WhatsApp Business API</span><span>ZATCA</span><span>RESTful APIs</span></div>
+                    </div>
+                    <div class="skill-group card-glow reveal" data-delay="2">
+                        <h3><i class="fa-solid fa-code"></i><span class="en">Programming</span><span class="ar">البرمجة</span></h3>
+                        <div class="chips">
+                            <span><img src="python.png" alt="">Python</span>
+                            <span><img src="js.png" alt="">JavaScript</span>
+                            <span><img src="java.png" alt="">Java</span>
+                            <span><img src="html.png" alt="">HTML</span>
+                            <span><img src="css.png" alt="">CSS</span>
+                            <span><img src="xml.png" alt="">XML</span>
+                            <span><img src="postgres.png" alt="">PostgreSQL</span>
+                        </div>
+                    </div>
+                    <div class="skill-group card-glow reveal" data-delay="3">
+                        <h3><i class="fa-solid fa-server"></i><span class="en">IT Infrastructure</span><span class="ar">البنية التحتية لتقنية المعلومات</span></h3>
+                        <div class="chips"><span>Microsoft 365</span><span>Exchange Online</span><span><span class="en">Networking</span><span class="ar">الشبكات</span></span><span>Grandstream PBX / VoIP</span><span>ZKTeco</span><span><img src="linux.png" alt="">Linux</span></div>
+                    </div>
+                    <div class="skill-group card-glow reveal" data-delay="4">
+                        <h3><i class="fa-solid fa-mobile-screen"></i><span class="en">Web, Mobile &amp; Tools</span><span class="ar">الويب والجوال والأدوات</span></h3>
+                        <div class="chips">
+                            <span><img src="flutter.png" alt="">Flutter</span>
+                            <span><span class="en">Responsive design</span><span class="ar">التصميم المتجاوب</span></span>
+                            <span><span class="en">CSS animations</span><span class="ar">حركات CSS</span></span>
+                            <span><img src="postman.png" alt="">Postman</span>
+                            <span><img src="get-hub.png" alt="">GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section" id="projects">
+            <div class="container">
+                <p class="eyebrow reveal center"><span class="en">Selected work</span><span class="ar">أعمال مختارة</span></p>
+                <h2 class="section-title center reveal">
+                    <span class="en">Projects</span>
+                    <span class="ar">المشاريع</span>
+                </h2>
+                <div class="projects">
+                    <div class="project card-glow tilt reveal" data-delay="1"><i class="fa-solid fa-users-gear"></i><h3><span class="en">HR Management System</span><span class="ar">نظام إدارة الموارد البشرية</span></h3></div>
+                    <div class="project card-glow tilt reveal" data-delay="2"><i class="fa-solid fa-building-user"></i><h3><span class="en">Housing Management System</span><span class="ar">نظام إدارة السكن</span></h3></div>
+                    <div class="project card-glow tilt reveal" data-delay="3"><i class="fa-solid fa-shield-halved"></i><h3><span class="en">Security Gate Module</span><span class="ar">وحدة البوابة الأمنية</span></h3></div>
+                    <div class="project card-glow tilt reveal" data-delay="4"><i class="fa-solid fa-ticket"></i><h3><span class="en">Tickets Management Module</span><span class="ar">وحدة إدارة التذاكر</span></h3></div>
+                    <div class="project card-glow tilt reveal" data-delay="1"><i class="fa-solid fa-plane-departure"></i><h3><span class="en">Riyadh Airport Project</span><span class="ar">مشروع مطار الرياض</span></h3></div>
+                    <div class="project card-glow tilt reveal" data-delay="2"><i class="fa-solid fa-mobile-screen-button"></i><h3><span class="en">Mobile Apps &amp; Modules</span><span class="ar">تطبيقات جوال ووحدات برمجية</span></h3></div>
+                    <div class="project card-glow tilt reveal" data-delay="3"><i class="fa-solid fa-globe"></i><h3><span class="en">Client Websites</span><span class="ar">مواقع إلكترونية للعملاء</span></h3></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CV -->
+        <section class="section cv-section" id="cv">
+            <div class="container">
+                <div class="cv-banner reveal">
+                    <div>
+                        <h2><span class="en">Want the full picture?</span><span class="ar">تريد الصورة كاملة؟</span></h2>
+                        <p><span class="en">Download my updated CV in English or Arabic.</span><span class="ar">حمّل سيرتي الذاتية المحدثة بالعربية أو الإنجليزية.</span></p>
+                    </div>
+                    <div class="cv-buttons">
+                        <a class="btn btn-dark magnetic" href="cv/Ali-Yousef-CV-EN.pdf" download="Ali-Yousef-CV-EN.pdf"><i class="fa-solid fa-file-pdf"></i> CV · English</a>
+                        <a class="btn btn-dark-ghost magnetic" href="cv/Ali-Yousef-CV-AR.pdf" download="Ali-Yousef-CV-AR.pdf"><i class="fa-solid fa-file-pdf"></i> السيرة · عربي</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section section-alt" id="contact">
+            <div class="container">
+                <p class="eyebrow reveal center"><span class="en">Contact</span><span class="ar">تواصل</span></p>
+                <h2 class="section-title center reveal">
+                    <span class="en">Let's <span class="gradient-text">work together</span></span>
+                    <span class="ar">لنعمل <span class="gradient-text">معاً</span></span>
+                </h2>
+                <div class="contact-grid">
+                    <a class="contact-card card-glow reveal" data-delay="1" href="https://wa.me/966557277941" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span class="label">WhatsApp</span>
+                        <span class="value" dir="ltr">+966 557 277 941</span>
+                    </a>
+                    <a class="contact-card card-glow reveal" data-delay="2" href="mailto:aydmkid@gmail.com">
+                        <i class="fa-regular fa-envelope"></i>
+                        <span class="label"><span class="en">Email</span><span class="ar">البريد الإلكتروني</span></span>
+                        <span class="value" dir="ltr">aydmkid@gmail.com</span>
+                    </a>
+                    <a class="contact-card card-glow reveal" data-delay="3" href="https://www.linkedin.com/in/engr-ali-youssef-876056234/" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                        <span class="label">LinkedIn</span>
+                        <span class="value" dir="ltr">engr-ali-youssef</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>© <span id="year">2026</span> <span class="en">Ali Yousef. All rights reserved.</span><span class="ar">علي يوسف. جميع الحقوق محفوظة.</span></p>
+            <a href="#home" class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
         </div>
     </footer>
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script>
-        AOS.init();
-    </script>
-    <script src="js/script.js"></script>
+
+    <script src="script.js"></script>
 </body>
 </html>
