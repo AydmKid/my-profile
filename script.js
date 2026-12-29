@@ -10,8 +10,8 @@
 
     /* ---------- Language ---------- */
     var roles = {
-        en: ["Odoo ERP Developer", "IT Administrator", "Odoo 18 & Odoo.sh Specialist", "Integration & Automation Builder"],
-        ar: ["مطوّر أنظمة Odoo ERP", "مسؤول تقنية معلومات", "متخصص Odoo 18 و Odoo.sh", "خبير التكامل والأتمتة"]
+        en: ["Odoo ERP Developer", "IT Administrator", "Odoo & Odoo.sh Specialist", "Integration & Automation Builder"],
+        ar: ["مطوّر أنظمة Odoo ERP", "مسؤول تقنية معلومات", "متخصص Odoo و Odoo.sh", "خبير التكامل والأتمتة"]
     };
     var titles = {
         en: "Ali Yousef | Odoo ERP Developer & IT Administrator",
