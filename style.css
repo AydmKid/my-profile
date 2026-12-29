@@ -414,7 +414,7 @@ html[dir="rtl"] .tl-card:hover { transform: translateX(-6px); }
     .tl-card { padding: 1.4rem; }
     .cv-banner { padding: 2.2rem 1.6rem; }
     .float-chip { font-size: .78rem; padding: .45rem .75rem; }
-    .chip-1 { inset-inline-start: -10%; } .chip-2 { inset-inline-end: -10%; } .chip-3 { inset-inline-start: -4%; } .chip-4 { inset-inline-end: -6%; top: -6%; }
+    .chip-1 { inset-inline-start: -10%; } .chip-2 { inset-inline-end: -10%; } .chip-3 { inset-inline-start: -4%; } .chip-4 { inset-inline-end: -6%; top: auto; bottom: 20%; }
     .logo-text { display: none; }
     .footer-inner { flex-direction: column; text-align: center; }
 }
