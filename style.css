@@ -326,6 +326,7 @@ html[dir="rtl"] .tl-card:hover { transform: translateX(-6px); }
 /* ---------- SKILLS ---------- */
 .skill-groups { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.3rem; }
 .skill-group { padding: 1.8rem; }
+.skill-group-wide { grid-column: 1 / -1; }
 .skill-group h3 { display: flex; align-items: center; gap: .7rem; font-size: 1.1rem; margin-bottom: 1.2rem; }
 .skill-group h3 i { color: var(--accent); }
 .chips { display: flex; flex-wrap: wrap; gap: .6rem; }

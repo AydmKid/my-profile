@@ -16,7 +16,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous">
-    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="stylesheet" href="style.css?v=5">
     <script>
         (function () {
             var d = document.documentElement, l = null;
@@ -125,10 +125,10 @@
         <div class="marquee" aria-hidden="true" dir="ltr">
             <div class="marquee-track">
                 <span>Odoo 15 · 17 · 18</span><i>✦</i><span>Odoo.sh</span><i>✦</i><span>Python</span><i>✦</i><span>ZATCA e-Invoicing</span><i>✦</i>
-                <span>WhatsApp Business API</span><i>✦</i><span>Microsoft 365</span><i>✦</i><span>MCP Server</span><i>✦</i><span>PostgreSQL</span><i>✦</i>
+                <span>WhatsApp Business API</span><i>✦</i><span>Microsoft 365</span><i>✦</i><span>MCP Server</span><i>✦</i><span>Claude API</span><i>✦</i><span>PostgreSQL</span><i>✦</i>
                 <span>Grandstream PBX</span><i>✦</i><span>Flutter</span><i>✦</i><span>REST APIs</span><i>✦</i><span>Networking</span><i>✦</i>
                 <span>Odoo 15 · 17 · 18</span><i>✦</i><span>Odoo.sh</span><i>✦</i><span>Python</span><i>✦</i><span>ZATCA e-Invoicing</span><i>✦</i>
-                <span>WhatsApp Business API</span><i>✦</i><span>Microsoft 365</span><i>✦</i><span>MCP Server</span><i>✦</i><span>PostgreSQL</span><i>✦</i>
+                <span>WhatsApp Business API</span><i>✦</i><span>Microsoft 365</span><i>✦</i><span>MCP Server</span><i>✦</i><span>Claude API</span><i>✦</i><span>PostgreSQL</span><i>✦</i>
                 <span>Grandstream PBX</span><i>✦</i><span>Flutter</span><i>✦</i><span>REST APIs</span><i>✦</i><span>Networking</span><i>✦</i>
             </div>
         </div>
@@ -201,7 +201,7 @@
                     <article class="card card-glow tilt reveal" data-delay="3">
                         <div class="card-icon"><i class="fa-solid fa-plug-circle-bolt"></i></div>
                         <h3><span class="en">Integrations &amp; AI</span><span class="ar">التكامل والذكاء الاصطناعي</span></h3>
-                        <p><span class="en">Odoo connected to WhatsApp Business (AI auto-replies, chatbots, campaigns), Microsoft 365 via OAuth, REST APIs, and AI assistants through an Odoo MCP server.</span><span class="ar">ربط Odoo مع WhatsApp Business (ردود آلية بالذكاء الاصطناعي، روبوتات محادثة، حملات)، و Microsoft 365 عبر OAuth، وواجهات REST، ومساعدات الذكاء الاصطناعي عبر خادم Odoo MCP.</span></p>
+                        <p><span class="en">Odoo connected to WhatsApp Business (AI auto-replies built on the Claude API, chatbots, campaigns), Microsoft 365 via OAuth, REST APIs, and AI assistants through an Odoo MCP server.</span><span class="ar">ربط Odoo مع WhatsApp Business (ردود آلية بالذكاء الاصطناعي مبنية على Claude API، روبوتات محادثة، حملات)، و Microsoft 365 عبر OAuth، وواجهات REST، ومساعدات الذكاء الاصطناعي عبر خادم Odoo MCP.</span></p>
                     </article>
                     <article class="card card-glow tilt reveal" data-delay="4">
                         <div class="card-icon"><i class="fa-solid fa-network-wired"></i></div>
@@ -240,20 +240,22 @@
                             <ul class="en">
                                 <li>Manage, configure, customize and troubleshoot Odoo 18 on Odoo.sh; develop bilingual (Arabic/English) custom modules and manage deployment across development, testing and production.</li>
                                 <li>Set up and manage an Odoo MCP server connecting the ERP with AI assistants for data access and workflow automation.</li>
+                                <li>Built an AI-powered WhatsApp auto-reply system integrating Odoo 18, the WhatsApp Business Cloud API and Anthropic's Claude API through a custom Python webhook controller, with human-takeover logic and phone-number normalization to match customers to Odoo contacts.</li>
                                 <li>Implement automated actions, scheduled jobs and approval workflows for sales, customer management and product coding.</li>
                                 <li>Ensure compliance with ZATCA e-invoicing requirements and validate electronic invoices.</li>
-                                <li>Integrate Odoo with WhatsApp Business for AI-powered auto-replies, chatbots and marketing campaigns; manage Grandstream UCM6302A PBX, VoIP and ZKTeco biometric attendance.</li>
+                                <li>Integrate Odoo with WhatsApp Business for automated welcome messages and marketing campaigns, and build chatbot flows on the Wasla platform; manage Grandstream UCM6302A PBX, VoIP and ZKTeco biometric attendance.</li>
                                 <li>Manage routers, switches and wireless access points; administer Microsoft 365 &amp; Exchange Online (MFA, password policies, Conditional Access) and integrate it with Odoo via OAuth.</li>
                             </ul>
                             <ul class="ar">
                                 <li>إدارة نظام Odoo 18 على منصة Odoo.sh وتهيئته وتخصيصه ومعالجة أعطاله، وتطوير وحدات مخصصة ثنائية اللغة وإدارة نشرها عبر بيئات التطوير والاختبار والإنتاج.</li>
                                 <li>إعداد وإدارة خادم Odoo MCP يربط نظام ERP بمساعدات الذكاء الاصطناعي للوصول إلى البيانات وأتمتة سير العمل.</li>
+                                <li>بناء نظام ردود آلية على واتساب مدعوم بالذكاء الاصطناعي يربط Odoo 18 مع WhatsApp Business Cloud API و Claude API من Anthropic عبر متحكم Webhook مخصص بلغة Python، مع منطق تحويل المحادثة إلى موظف بشري وتوحيد صيغ أرقام الجوال لمطابقة العملاء مع جهات الاتصال في Odoo.</li>
                                 <li>تنفيذ الإجراءات الآلية والمهام المجدولة وسير عمل الموافقات للمبيعات وإدارة العملاء وترميز المنتجات.</li>
                                 <li>ضمان الامتثال لمتطلبات الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك (ZATCA) والتحقق من صحة الفواتير.</li>
-                                <li>ربط Odoo مع WhatsApp Business للردود الآلية المدعومة بالذكاء الاصطناعي وروبوتات المحادثة والحملات التسويقية، وإدارة السنترال Grandstream UCM6302A و VoIP وأنظمة الحضور بالبصمة ZKTeco.</li>
+                                <li>ربط Odoo مع WhatsApp Business لرسائل الترحيب الآلية والحملات التسويقية، وبناء مسارات روبوت محادثة على منصة وصلة (Wasla)، وإدارة السنترال Grandstream UCM6302A و VoIP وأنظمة الحضور بالبصمة ZKTeco.</li>
                                 <li>إدارة أجهزة الشبكة ونقاط الوصول اللاسلكية، وإدارة Microsoft 365 و Exchange Online (MFA، سياسات كلمات المرور، الوصول المشروط) وربطه مع Odoo عبر OAuth.</li>
                             </ul>
-                            <div class="tags"><span>Odoo 18</span><span>Odoo.sh</span><span>MCP</span><span>ZATCA</span><span>WhatsApp API</span><span>Microsoft 365</span></div>
+                            <div class="tags"><span>Odoo 18</span><span>Odoo.sh</span><span>MCP</span><span>Claude API</span><span>ZATCA</span><span>WhatsApp API</span><span>Microsoft 365</span></div>
                         </div>
                     </div>
 
@@ -405,6 +407,10 @@
                             <span><img src="get-hub.png" alt="">GitHub</span>
                         </div>
                     </div>
+                    <div class="skill-group skill-group-wide card-glow reveal" data-delay="1">
+                        <h3><i class="fa-solid fa-robot"></i><span class="en">AI &amp; Automation</span><span class="ar">الذكاء الاصطناعي والأتمتة</span></h3>
+                        <div class="chips"><span>Claude API (Anthropic)</span><span><span class="en">LLM integration</span><span class="ar">دمج النماذج اللغوية (LLM)</span></span><span>MCP Server</span><span><span class="en">AI chatbots &amp; auto-replies</span><span class="ar">روبوتات المحادثة والردود الذكية</span></span><span><span class="en">WhatsApp AI bot</span><span class="ar">بوت واتساب ذكي</span></span><span><span class="en">AI-assisted development</span><span class="ar">التطوير بمساعدة الذكاء الاصطناعي</span></span></div>
+                    </div>
                 </div>
                 <div class="cert card-glow reveal">
                     <i class="fa-solid fa-award"></i>
@@ -425,6 +431,8 @@
                     <span class="ar">المشاريع</span>
                 </h2>
                 <div class="projects">
+                    <div class="project card-glow tilt reveal" data-delay="1"><i class="fa-brands fa-whatsapp"></i><h3><span class="en">AI WhatsApp Auto-Reply Bot (Odoo 18 + Claude API)</span><span class="ar">بوت الردود الآلية الذكية على واتساب (Odoo 18 + Claude API)</span></h3></div>
+                    <div class="project card-glow tilt reveal" data-delay="2"><i class="fa-solid fa-robot"></i><h3><span class="en">Odoo MCP Server for AI Assistants</span><span class="ar">خادم Odoo MCP لمساعدات الذكاء الاصطناعي</span></h3></div>
                     <div class="project card-glow tilt reveal" data-delay="1"><i class="fa-solid fa-users-gear"></i><h3><span class="en">HR Management System</span><span class="ar">نظام إدارة الموارد البشرية</span></h3></div>
                     <div class="project card-glow tilt reveal" data-delay="2"><i class="fa-solid fa-building-user"></i><h3><span class="en">Housing Management System</span><span class="ar">نظام إدارة السكن</span></h3></div>
                     <div class="project card-glow tilt reveal" data-delay="3"><i class="fa-solid fa-shield-halved"></i><h3><span class="en">Security Gate Module</span><span class="ar">وحدة البوابة الأمنية</span></h3></div>
@@ -488,7 +496,7 @@
         </div>
     </footer>
 
-    <script src="script.js?v=4"></script>
+    <script src="script.js?v=5"></script>
     <script data-goatcounter="https://tekno.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
